@@ -1,5 +1,14 @@
-## Demo Story
+## MidPresentation Structure
+- Intro (1 min) (1 person)
+- Live demo (4 mins) (1 person)
+- QnA (3 mins) (2 people)
 
+## Intro
+- Abstract introduction about our project
+- UI structure
+- Model & API structure
+
+## Live Demo Story
 1. Login
 2. Explain Dashboard
 3. Add member to the workspace
