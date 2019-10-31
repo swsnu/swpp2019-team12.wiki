@@ -1,7 +1,7 @@
 ## MidPresentation Structure
 - Intro (1 min) (1 person)
-- Live demo (4 mins) (1 person)
-- QnA (3 mins) (2 people)
+- Live demo (4 mins) (2 people)
+- QnA (3 mins) (Everyone)
 
 ## Intro
 - Abstract introduction about our project
