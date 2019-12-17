@@ -25,7 +25,9 @@ Meetingoverflow is a powerful service that allows you to write and manage your m
 
 ## Models
 ### E-R Diagram
-<img width="651" alt="스크린샷 2019-12-17 오후 9 13 12" src="https://user-images.githubusercontent.com/35886730/70994765-42ad4100-2112-11ea-87e4-6890bb076b1e.png">
+
+![Blank ERD](https://user-images.githubusercontent.com/35886730/71012152-f83bbc80-2131-11ea-8c5c-7fbabb93d521.png)
+
 
 - Rectangle stands for entity set, diamond stands for relationship set, and symbols at the end of each lines represent mapping cardinality constraints (Detail is described by the following image). Entity attributes are listed inside entity rectangle, and underlined attribute indicates primary key.
 
