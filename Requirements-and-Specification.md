@@ -38,9 +38,11 @@ There are two competitors in documention tool service: 'Google Docs' and 'Notion
 ## Customer Needs
 
 -   Having a meeting is inevitable for any group. (e.g. team project in school, many types of meetings in company, etc.)
--   Meeting participants would want to keep a record of their meeting and share it together simultaneously.
--   It will be more useful to keep track of continuous meetings about the same subject.
--   Meeting participants would not only want to get a gist of the overall meetings, but also want to see their assigned TODOs at a glance.
+-   Providing only blank pages make writing meeting notes inconvenient.
+-   Meeting participants want to keep a record of their meeting and share it together in real-time.
+-   Meeting participants want to save all their meeting notes in one shared workspace.
+-   It will be more useful to keep track of continuous meetings with same label.
+-   Meeting participants want to see the flow of their meeting; Agendas they discussed in the specific meeting, or Todos assigned in the specific meeting.
 
 
 
@@ -60,31 +62,28 @@ There are two competitors in documention tool service: 'Google Docs' and 'Notion
 
 1.  After logging in to a participating workspace, user can create a new meeting note.
 2.  In creating a meeting note page, user can add or delete or modify blocks that Meetingoverflow provides(ex. agenda block/text block/todo block/image block) freely.
-3.  User can create agenda blocks per each agenda, and inside the agenda block, user can write details of the meeting and Todos.
+3.  User can create agenda blocks per each agenda, and inside the agenda block, user can write details of the meeting with all the blocks we provide(ex. text block/image block/todo block).
 4.  User can assign workspace participants to each Todos.
-5.  User can tag important keywords to each meeting.
+5.  User can label important keywords to each meeting and their meeting agendas.
 
 **Exception:**
 
-1.  The meeting note must include at least one agenda block.
-2.  If user puts no input to the meeting note, the save button should be deactivated.
+1.  Agenda block must contain at least one block inside itself.
 
 **Acceptance Test:**
 
-1.  When clicking 'create meeting note' button in the workspace, the screen displays selectable template options.
-2.  User can select appropriate meeting note template and create new meeting note.
-3.  When clicking the + button located at the right bottom side of creating new meeting note page, addable elements appears.
-4.  User can change the position of the component by drag and drop.
-5.  If the agenda block is focused, the block is expanded on the right panel.
-6.  User can create new Todos by + button inside the agenda block.
-7.  When creating new Todos, the screen displays the participants of the workspace who can be assigned.
-8.  User can save the meeting note by clicking the complete button.
+1.  User can create new meeting note.
+2.  Clicking block create buttons on the left side of the note writing page, the block should appear.
+3.  User can change the position of the blocks by drag and drop.
+4.  User can create new blocks inside the agenda block by clicking buttons inside the agenda block.
+5.  When creating new Todos, the screen displays the participants of the workspace who can be assigned.
+6.  The meeting note is saved automatically.
 
 
 
-### Story#2: Overview Previouse Meeting Note 
+### Story#2: Overview the Flow of the Meeting 
 
-**Feature**: Overview previous meeting notes.
+**Feature**: Overview the flow of the meeting in the dashboard page.
 
 **Actors**: Those who want to check the flow of their meeting.
 
@@ -94,18 +93,17 @@ There are two competitors in documention tool service: 'Google Docs' and 'Notion
 
 **Scenario**:
 
-1.  Workspace home webpage displays the progress of the meeting.
-2.  If user want to see the detailed content, user can choose the meeting note of a specific date.
-3.  When clicking Todo, user can see the meeting note containing corresponding Todo.
+1.  Dashboard page displays the progress of the meeting.
+2.  If user want to see the detailed agendas and todos, user can choose the meeting note of a specific date.
+3.  When clicking specific meeting note, agendas and todos inside it should appear.
 4.  After completing Todo, user clicks 'Done' button.
 
 **Acceptance Test**:
 
-1.  After logging in the main page of workspace renders the progress of agendas, Todos assigned to each user and the flow of the previous meeting notes.
-2.  If there is completed Todo, user can click 'Done' checkbox. That Todo moves to the list of completed Todos.
-3.  Clicking specific agenda leads to the meeting note of that agenda.
-4.  Selecting specific date leads to the meeting note of that date.
-5.  User can modify the meeting note by clicking the modifying button.
+1.  After logging in the main page of workspace renders the all the meeting notes included in that workspace.
+2.  If there is completed Todo, user can click 'Done' checkbox. This deactivates todo.
+3.  Clicking specific meeting note will make agendas and todos inside it appear.
+4.  Clicking open meeting note button in the dashboard page leads to that original note page.
 
 
 
