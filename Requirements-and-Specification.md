@@ -17,7 +17,7 @@ Version 1.0
 
 ## Project Abstraction
 
-During the team meeting, all the members speak a lot and documenting all the ideas and issues is critical for a further progress. However, some tools as a documentation tool never can satisfy users. So our service _**Meetingoverflowe**_, solves these problems of inconvenience and helps writing and managing meeting note in a more organized way by providing powerful functionalities.
+During the team meeting, all the members speak a lot and documenting all the ideas and issues is critical for a further progress. However, some tools as a documentation tool never can satisfy users. So our service _**Meetingoverflow**_, solves these problems of inconvenience and helps writing and managing meeting note in a more organized way by providing powerful functionalities.
 
 
 
