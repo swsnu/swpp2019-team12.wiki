@@ -1,7 +1,9 @@
 # Welcome to the Meetingoverflow wiki!
 
-Design and Planning
+
+
+[Requirements and Specification](https://github.com/swsnu/swpp2019-team12/wiki/Requirements-and-Specification)
 
 [MidPresentation](https://github.com/swsnu/swpp2019-team12/wiki/MidPresentation)
 
-Requirements and Specification
+[Design and Planning](https://github.com/swsnu/swpp2019-team12/wiki/Design-and-Planning)
