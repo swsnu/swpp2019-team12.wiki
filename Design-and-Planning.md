@@ -32,7 +32,11 @@ Meetingoverflow is a powerful service that allows you to write and manage your m
 - Rectangle stands for entity set, diamond stands for relationship set, and symbols at the end of each lines represent mapping cardinality constraints (Detail is described by the following image). Entity attributes are listed inside entity rectangle, and underlined attribute indicates primary key.
 
 ### Schema
-<img width="598" alt="스크린샷 2019-12-18 오전 1 14 56" src="https://user-images.githubusercontent.com/35886730/71013433-05f24180-2134-11ea-9270-8c34f6cbaf9a.png">
+
+<img width="576" alt="스크린샷 2019-12-18 오전 1 15 51" src="https://user-images.githubusercontent.com/35886730/71013500-202c1f80-2134-11ea-8ea6-1204d1007887.png">
+
+
+
 
 
 - Here is the relation schema diagram based on E-R diagram. This is also the structure of Django models.
