@@ -34,94 +34,98 @@ Meetingoverflow is a powerful service that allows you to write and manage your m
 ### Containers
 Dashboard
 1. Left Bar
-* handleCreateWorkspace(): Create new workspace.
-* handleChangeWorkspace(): Change to another workspace. 
-* handleInviteMembers(): Renders modal that user can search other teammates and invite them to the workspace.
-* handleCreateNote(): Render the basic info modal page for creating new meeting note. 
+    * handleCreateWorkspace(): Create new workspace.
+    * handleChangeWorkspace(): Change to another workspace. 
+    * handleInviteMembers(): Renders modal that user can search other teammates and invite them to the workspace.
+    * handleCreateNote(): Render the basic info modal page for creating new meeting note. 
 
 2. Dashboard Block
-* handleClickDashboardBlockAgenda(): Redirect to the specific note page that contains the agenda.
-* handleClickDashboardBlockTodo(): Redirect to the specific note page that contains the todo.
+    * handleClickDashboardBlockAgenda(): Redirect to the specific note page that contains the agenda.
+    * handleClickDashboardBlockTodo(): Redirect to the specific note page that contains the todo.
 
 3. Dashboard Note
-* handleClickDashboardBlockNote(): Redirect to the specific previous note page.
+    * handleClickDashboardBlockNote(): Redirect to the specific previous note page.
 
 Note
 1. Note Left
-* handleChangeTitle(note_title:string): Save input value of note title typed by user. handleChangeDatetime(meeting_date: datetimefield): Save input value of date time typed by user.
-* handleAddParticipant(): Add participants list to the meeting note. 
-* handleStartAutoTyping(): Start the auto-typing speech-to-text ML feature. 
-* handleCompleteMeeting(): Complete the auto-typing speech-to-text ML feature.
+    * handleChangeTitle(note_title:string): Save input value of note title typed by user.   
+    * handleChangeDatetime(meeting_date: datetimefield): Save input value of date time typed by user.
+    * handleAddParticipant(): Add participants list to the meeting note. 
+    * handleStartAutoTyping(): Start the auto-typing speech-to-text ML feature. 
+    * handleCompleteMeeting(): Complete the auto-typing speech-to-text ML feature.
 
 2. Note Right Unfocus
-* handleClickPreviousNote(): Shows the overview of the specific previous note. 
+    * handleClickPreviousNote(): Shows the overview of the specific previous note. 
 
 3. Note Right Unfocus
-* handleDeleteNote(): Delete the specific meeting note. 
+    * handleDeleteNote(): Delete the specific meeting note. 
 
 4. Basic Info Modal
-* handleChangeNoteTitle(note_title: string): Save input value of note title typed by user. handleChangeMeetingDate(meeting_date: datetimefield): Save input value of meeting date typed by user.
-* handleChangeParticipant(participant: string[]): Save input value of participants typed by user.
-* handleChangeLocation(location: string): Save input value of location typed by user. 
-* handleChangeTags(tags: string[]): Save input values of tags typed by user. handleChangeNumberOfAgenda(number_of_agenda:int): Save input value of the number of agendas typed by user.
-* handleCreateCancel(): Cancel the creation of note page.
-* handleCreateConfirm(): Confirm the input values, and redirects to the creating note page.
+    * handleChangeNoteTitle(note_title: string): Save input value of note title typed by user.
+    * handleChangeMeetingDate(meeting_date: datetimefield): Save input value of meeting date typed by user.
+    * handleChangeParticipant(participant: string[]): Save input value of participants typed by user.
+    * handleChangeLocation(location: string): Save input value of location typed by user. 
+    * handleChangeTags(tags: string[]): Save input values of tags typed by user. 
+    * handleChangeNumberOfAgenda(number_of_agenda:int): Save input value of the number of agendas typed by user.
+    * handleCreateCancel(): Cancel the creation of note page.
+    * handleCreateConfirm(): Confirm the input values, and redirects to the creating note page.
 
 Blocks
 1. Block Expanded Agenda
-* handleChangeTitle(agenda_title: string): Save input value of title typed by user. handleChangeDiscussion(agenda_discussion: string): Save input value of discussion typed by user.
-* handleChangeTodo(agenda_todo: Todo): Save input value of todos typed by user. 
-* handleCreateTodo(): Add new todo block to the agenda.
-* handleAssignTodo(): Renders teammates name list so that one can assign todos.
-* handleCreateSubBlock(): Add subblock to the agenda. 
+    * handleChangeTitle(agenda_title: string): Save input value of title typed by user. 
+    * handleChangeDiscussion(agenda_discussion: string): Save input value of discussion typed by user.
+    * handleChangeTodo(agenda_todo: Todo): Save input value of todos typed by user. 
+    * handleCreateTodo(): Add new todo block to the agenda.
+    * handleAssignTodo(): Renders teammates name list so that one can assign todos.
+    * handleCreateSubBlock(): Add subblock to the agenda. 
 
 Sign
 1. Sign in
-* handleChangeEmail(user_email: string): Save input value of email typed by user. handleChangePassword(user_password: string): Save input value of password typed by user.
-* handleSignIn(user_email: string, user_password: string): Make registered user signed in. If user_email and user_password do not match, alert the user that email or password is wrong. If sign in is successful, redirect to the dashboard page.
-* handleNavigateSignUp() : Redirect to Sign Up page.
+    * handleChangeEmail(user_email: string): Save input value of email typed by user. handleChangePassword(user_password: string): Save input value of password typed by user.
+    * handleSignIn(user_email: string, user_password: string): Make registered user signed in. If user_email and user_password do not match, alert the user that email or password is wrong. If sign in is successful, redirect to the dashboard page.
+    * handleNavigateSignUp() : Redirect to Sign Up page.
 
 2. Sign Up
-* handleChangeEmail(user_email: string) : Save input value of email typed by user. handleChangePassword(user_password: string): Save input value of password typed by user.
-* handleChangeNickname(user_nickname: string): Save input value of nickname typed by user.
-* handleSignUp(user_email: string, user_password: string, user_nickname: string): Make a new user. If user_email or user_nickname is already used, alert the user to use other email or nickname. If sign up is successful, redirect to the dashboard page. 
-* handleNavigateSignIn() : Redirect to Sign In page.
+    * handleChangeEmail(user_email: string) : Save input value of email typed by user. handleChangePassword(user_password: string): Save input value of password typed by user.
+    * handleChangeNickname(user_nickname: string): Save input value of nickname typed by user.
+    * handleSignUp(user_email: string, user_password: string, user_nickname: string): Make a new user. If user_email or user_nickname is already used, alert the user to use other email or nickname. If sign up is successful, redirect to the dashboard page. 
+    * handleNavigateSignIn() : Redirect to Sign In page.
 
 
 ### Components
 Dashboard
 1. Dashboard Block Agenda
-- handleNavigateAgenda(): Redirect to the specific note page that contains the agenda. 
-- handleNavigateRelativeTodos(): Redirect to the specific note page that contains the todo.
+    - handleNavigateAgenda(): Redirect to the specific note page that contains the agenda. 
+    - handleNavigateRelativeTodos(): Redirect to the specific note page that contains the todo.
 2. Dashboard Block Todo
-- handleNavigateTodos(): Redirect to the specific note page that contains the todo.
-- handleToggleDone(): Change Todo status from undone to done. 
+    - handleNavigateTodos(): Redirect to the specific note page that contains the todo.
+    - handleToggleDone(): Change Todo status from undone to done. 
 3. Dashboard Block Summary
 
 Note
 1. Note Left Bar
-* handleAddTextBlock(): Add text block to the note. 
-* handleAddAgendaBlock(): Add agenda block to the note. 
-* handleAddImageBlock(): Add Image block to the note. 
-* handleAddTodoBlock(): Add Todo block to the note.
+    * handleAddTextBlock(): Add text block to the note. 
+    * handleAddAgendaBlock(): Add agenda block to the note. 
+    * handleAddImageBlock(): Add Image block to the note. 
+    * handleAddTodoBlock(): Add Todo block to the note.
 
 Blocks
 1. Block Text 
-- handleChangeTitle(content: string): Save input value of content typed by user. 
+    - handleChangeTitle(content: string): Save input value of content typed by user. 
 2. Block Image
-- handleChangeImage(content: Image): Save image file of content uploaded by user. 
+    - handleChangeImage(content: Image): Save image file of content uploaded by user. 
 3. Block Calendar
-- handleChangeCalendar(content: Calendar): Save calendar object uploaded by user. 
+    - handleChangeCalendar(content: Calendar): Save calendar object uploaded by user. 
 4. Block Table
-- handleChangeTable(content: Table): Save table object of content that is uploaded by user. 
+    - handleChangeTable(content: Table): Save table object of content that is uploaded by user. 
 5. Block Todo
-- handleChangeTodo(content: string): Save input value of todo typed by user. 
-- handleChangeStatus(is_done: boolean): Save todo status designated by user. 
-- handleAssign(): Renders teammates name list so that one can assign todos to teammates.
+    - handleChangeTodo(content: string): Save input value of todo typed by user. 
+    - handleChangeStatus(is_done: boolean): Save todo status designated by user. 
+    - handleAssign(): Renders teammates name list so that one can assign todos to teammates.
 6. Block Preview Agenda
-- handleClickToDetail(): Renders detailed preview page of agenda. 
+    - handleClickToDetail(): Renders detailed preview page of agenda. 
 7. Block Preview PDF
-- handleClickToDetail(): Renders detailed preview page of PDF file.
+    - handleClickToDetail(): Renders detailed preview page of PDF file.
 
 ## Backend Design
 
