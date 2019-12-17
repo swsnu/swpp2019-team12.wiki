@@ -130,15 +130,6 @@ Workspace
 3. Dashboard Note
     * handleClickDashboardBlockNote(): Redirect to the specific previous note page.
 
-Blocks
-1. Block Expanded Agenda
-    * handleChangeTitle(agenda_title: string): Save input value of title typed by user. 
-    * handleChangeDiscussion(agenda_discussion: string): Save input value of discussion typed by user.
-    * handleChangeTodo(agenda_todo: Todo): Save input value of todos typed by user. 
-    * handleCreateTodo(): Add new todo block to the agenda.
-    * handleAssignTodo(): Renders teammates name list so that one can assign todos.
-    * handleCreateSubBlock(): Add subblock to the agenda. 
-
 User
 1. Sign in
     * handleSignIn(user_email: string, user_password: string): Make registered user signed in. If user_email and user_password do not match, alert the user that email or password is wrong. If sign in is successful, redirect to the dashboard page.
@@ -153,14 +144,9 @@ User
 
 
 #### Components
-Dashboard
-1. Dashboard Block Agenda
-    - handleNavigateAgenda(): Redirect to the specific note page that contains the agenda. 
-    - handleNavigateRelativeTodos(): Redirect to the specific note page that contains the todo.
-2. Dashboard Block Todo
-    - handleNavigateTodos(): Redirect to the specific note page that contains the todo.
-    - handleToggleDone(): Change Todo status from undone to done. 
-3. Dashboard Block Summary
+Workspace_main
+1. Overview
+    - handleNoteClick(): Renders agendas and todos related to the specific note.
 
 Note
 1. Note Left Bar
@@ -170,16 +156,20 @@ Note
     * handleAddTodoBlock(): Add Todo block to the note.
 
 Blocks
-1. Block Text 
-    - handleChangeTitle(content: string): Save input value of content typed by user. 
-2. Block Image
-    - handleChangeImage(content: Image): Save image file of content uploaded by user. 
-3. Block Todo
-    - handleChangeTodo(content: string): Save input value of todo typed by user. 
-    - handleChangeStatus(is_done: boolean): Save todo status designated by user. 
-    - handleAssign(): Renders teammates name list so that one can assign todos to teammates.
-4. Block Agenda
-    - handleClickToDetail(): Renders detailed page of agenda. 
+1. Agenda
+    - handleAddTextBlock(): Add new text block inside the agenda block.
+    - handleAddImageBlock(): Add new image block inside the agenda block.
+    - handleAddTodoBlock(): Add new todo block inside the agenda block.
+    - handleClickDelete(): Delete the agenda block.
+2. Image
+    - handleSubmit(): Patch the image block with the image file and image caption.
+    - handleClickDelete(): Delete the image block.
+3. Tag
+4. Text
+    - handleClickDelete(): Delete the text block.
+5. Todo
+    - handleChangeTodo(content: string): Save input value of todo typed by user.
+    - handleClickDelete(): Delete the specific Todo.
 
 
 ## Backend Design
