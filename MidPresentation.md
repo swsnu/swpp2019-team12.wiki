@@ -25,3 +25,6 @@
 
 ## Requirement
 - Seed Users, Workspace, Notes, Several Blocks before the Demo
+
+## PPT
+[MeetingOverFlow_Demo.pdf](https://github.com/swsnu/swpp2019-team12/files/3973530/MeetingOverFlow_Demo.pdf)
