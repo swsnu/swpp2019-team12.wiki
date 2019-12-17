@@ -119,7 +119,7 @@ There are two competitors in documention tool service: 'Google Docs' and 'Notion
 
 Trigger: Click the 'Start STT' button.
 
-**Exception:**Service should prevent a situation which users create several speedwritings by clicking 'Start STT' button and 'Stop' button repeatedly.
+**Exception** :Service should prevent a situation which users create several speedwritings by clicking 'Start STT' button and 'Stop' button repeatedly.
 
 **Scenario**:
 
@@ -143,11 +143,11 @@ Trigger: Click the 'Start STT' button.
 
 <img width="1178" alt="User_Interface" src="https://user-images.githubusercontent.com/34740877/66252204-8c34f380-e793-11e9-84da-c60b4ad04b81.png">
 
-1.  If a user clicks New Meeting button, *'Template Select'*page pops up. In this page, the user can add or emit template blocks(components) by checkbox. At least one *'Agenda'*block should be selected, or the 'C*onfirm'*button will be disabled.
-2.  After clicking the confirm button in the Template Select pop-up page, the user will be redirected to a Meeting Note page. This page consists of several blocks selected in the previous stage. The user can fill in these blocks freely. Also, any block can be deleted by pressing *'Delete'*button.
-3.  The user can add additional blocks by pressing *'Add Blocks'*button. A pop-up page similar with the *'Template Select'*page will appear. Blocks that cannot be added more will be disabled.
-4.  The user will be redirected to the *'Meeting Note'*page after selecting the *'Confirm'*button in the *'Add blocks'*page.
-5.  As the user click any block in the *'Meeting Note'*page, a detail about selected block appears in the right section of the browser. Here, the user can write down contents and add *'TODOs'*. There are *'Assign to ...'*button in a *'TODO'*block, which shows every assignable participants' list when clicked. The user can choose multiple assignees. The block can be deleted by pressing *'Delete'*button.
-6.  The user can finish creating or editing the meeting page by pressing *'Complete Meeting'*button, and will be redirected to the *'Dashboard'*page. Agendas and TODOs discussed in the meeting is going to be added automatically. Also, new 'Meeting Note' will be also added in the 'Meeting Note Overview' section.
+1.  If a user clicks New Meeting button, *'Template Select'* page pops up. In this page, the user can add or emit template blocks(components) by checkbox. At least one *'Agenda'* block should be selected, or the *'Confirm'* button will be disabled.
+2.  After clicking the confirm button in the Template Select pop-up page, the user will be redirected to a Meeting Note page. This page consists of several blocks selected in the previous stage. The user can fill in these blocks freely. Also, any block can be deleted by pressing *'Delete'* button.
+3.  The user can add additional blocks by pressing *'Add Blocks'* button. A pop-up page similar with the *'Template Select'* page will appear. Blocks that cannot be added more will be disabled.
+4.  The user will be redirected to the *'Meeting Note'* page after selecting the *'Confirm'* button in the *'Add blocks'* page.
+5.  As the user click any block in the *'Meeting Note'* page, a detail about selected block appears in the right section of the browser. Here, the user can write down contents and add *'TODOs'* . There are *'Assign to ...'* button in a *'TODO'* block, which shows every assignable participants' list when clicked. The user can choose multiple assignees. The block can be deleted by pressing *'Delete'* button.
+6.  The user can finish creating or editing the meeting page by pressing *'Complete Meeting'* button, and will be redirected to the *'Dashboard'* page. Agendas and TODOs discussed in the meeting is going to be added automatically. Also, new 'Meeting Note' will be also added in the 'Meeting Note Overview' section.
 7.  While creating a new 'Meeting Note', the user can press the 'Auto Typing' button and activate the 'Speech to Text' feature. Every speech of meeting participants' will be translated into text, tagged by the speakers line by line automatically through the AI. This text will be attached to the 'Meeting Note' so that the user can take a look at it afterward.
 8.  Selecting one of the Meeting Notes or TODOs in the Dashboard, the user will be redirected to the specific 'Meeting Note' page and check the details.
