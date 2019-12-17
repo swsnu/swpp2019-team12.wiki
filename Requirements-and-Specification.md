@@ -26,13 +26,10 @@ During the team meeting, all the members speak a lot and documenting all the ide
 There are two competitors in documention tool service: 'Google Docs' and 'Notion'.
 
 -   Google Docs
-
     -   Pros: Participants of the meeting can easily share documents.
-
     -   Cons: Managing documents by the unit of workspace is complicated, and users cannot upload files inside the document.
 
 -   Notion
-
     -   Pros: Users also can easily share documents, and users can easily manage documents by the unit of workspace.
     -   Cons: But because notion is not specialized in meeting notes, users cannot check the flow or the progress of meetings easily.
 
