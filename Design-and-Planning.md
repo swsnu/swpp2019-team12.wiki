@@ -48,22 +48,18 @@ The functionality and the requirement for each page are described as below.
     * Get 'email', 'password', 'nickname' as user inputs.
     * Check the 'email' and 'password' validation
     * All inputs are required to sign up
-    * If user clicks the sign up button, navigate to Dashboard Page
+    * If user clicks the sign up button, navigate to Workspace Selection Page
 2.  Sign In Page ( /signin )
     * Sign In user
     * Get 'email', 'password' as user inputs.
-    * Provide google login
     * If user clicks the sign in button, navigate to Dashboard Page
 
 3.  DashboardPage(/:workspace_name/:w_id)
     * Workspace dashboard page
-    * User can see all agendas of the workspace
-    * User can see all todos assigned to this user
-    * User can see all previous notes
+    * User can see all notes in the specific workspace.
     * If user clicks invite member button, the modal popped up and can invite new member to this workspace
-    * If user clicks agendas, navigate to Note Page discussed that specific agenda
-    * If user clicks todos, navigate to Note Page assigned to logged in user
-    * If user clicks previous meeting note, navigate to Note Page
+    * If user clicks specific note, agendas and todos related to it is rendered.
+    * If user clicks open note button, the original note page is redirected.
     * If user clicks create new meeting note button, navigate to Basic Note Info Page for creating new note
 
 4.  WorkspaceSettingPage(/:workspace_name/:w_id/setting) 
@@ -76,10 +72,9 @@ The functionality and the requirement for each page are described as below.
 6.  NoteLeftPage(/:workspace_name/:w_id/:note_title/:n_id)
     * Note Left Page
     * User can see all contents about meeting
-    * User can modify basic note infomation directly
     * User can modify layout by drag and drop
-    * If user clicks block icons located in, new blocks be created
-    * If user clicks auto typing button, ML auto typing activate and all speechs are recorded. If user clicks delete note button, note is deleted
+    * If user clicks add-block icons located in the left side, new blocks be created
+    * If user clicks auto typing button, ML auto typing activate and all speechs are recorded. 
 
 
 ## Controller Design
