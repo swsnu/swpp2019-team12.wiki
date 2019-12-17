@@ -98,20 +98,6 @@ Frontend Components
 
 ### Frontend Algorithms
 #### Containers
-Dashboard
-1. Left Bar
-    * handleCreateWorkspace(): Create new workspace.
-    * handleChangeWorkspace(): Change to another workspace. 
-    * handleInviteMembers(): Renders modal that user can search other teammates and invite them to the workspace.
-    * handleCreateNote(): Render the basic info modal page for creating new meeting note. 
-
-2. Dashboard Block
-    * handleClickDashboardBlockAgenda(): Redirect to the specific note page that contains the agenda.
-    * handleClickDashboardBlockTodo(): Redirect to the specific note page that contains the todo.
-
-3. Dashboard Note
-    * handleClickDashboardBlockNote(): Redirect to the specific previous note page.
-
 Note
 1. Note Left
     * handleChangeTitle(note_title:string): Save input value of note title typed by user.   
@@ -130,6 +116,20 @@ Note
     * handleCreateCancel(): Cancel the creation of note page.
     * handleCreateConfirm(): Confirm the input values, and redirects to the creating note page.
 
+Workspace
+1. Left Bar
+    * handleCreateWorkspace(): Create new workspace.
+    * handleChangeWorkspace(): Change to another workspace. 
+    * handleInviteMembers(): Renders modal that user can search other teammates and invite them to the workspace.
+    * handleCreateNote(): Render the basic info modal page for creating new meeting note. 
+
+2. Dashboard Block
+    * handleClickDashboardBlockAgenda(): Redirect to the specific note page that contains the agenda.
+    * handleClickDashboardBlockTodo(): Redirect to the specific note page that contains the todo.
+
+3. Dashboard Note
+    * handleClickDashboardBlockNote(): Redirect to the specific previous note page.
+
 Blocks
 1. Block Expanded Agenda
     * handleChangeTitle(agenda_title: string): Save input value of title typed by user. 
@@ -139,15 +139,15 @@ Blocks
     * handleAssignTodo(): Renders teammates name list so that one can assign todos.
     * handleCreateSubBlock(): Add subblock to the agenda. 
 
-Sign
+User
 1. Sign in
-    * handleChangeEmail(user_email: string): Save input value of email typed by user. handleChangePassword(user_password: string): Save input value of password typed by user.
     * handleSignIn(user_email: string, user_password: string): Make registered user signed in. If user_email and user_password do not match, alert the user that email or password is wrong. If sign in is successful, redirect to the dashboard page.
     * handleNavigateSignUp() : Redirect to Sign Up page.
 
 2. Sign Up
-    * handleChangeEmail(user_email: string) : Save input value of email typed by user. handleChangePassword(user_password: string): Save input value of password typed by user.
-    * handleChangeNickname(user_nickname: string): Save input value of nickname typed by user.
+    * handleCheckEmail(user_email: string) : Check input value of email typed by user. 
+    * handleCheckPassword(user_password: string): Check input value of password typed by user.
+    * handleCheckPasswordConfirmation(user_password: string): Check input value of password typed by user.
     * handleSignUp(user_email: string, user_password: string, user_nickname: string): Make a new user. If user_email or user_nickname is already used, alert the user to use other email or nickname. If sign up is successful, redirect to the dashboard page. 
     * handleNavigateSignIn() : Redirect to Sign In page.
 
