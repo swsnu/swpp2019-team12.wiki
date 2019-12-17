@@ -20,7 +20,7 @@ Meetingoverflow is a powerful service that allows you to write and manage your m
 
 
 ## System Architecture
-<img width="463" alt="스크린샷 2019-12-17 오후 8 26 35" src="https://user-images.githubusercontent.com/35886730/70994658-0da0ee80-2112-11ea-9c0c-8aa6d0fb09db.png">
+<img width="383" alt="스크린샷 2019-12-18 오전 12 12 02" src="https://user-images.githubusercontent.com/35886730/71008009-426d6f80-212b-11ea-8a73-12e942347f11.png">
 
 
 ## Models
