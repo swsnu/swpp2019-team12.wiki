@@ -11,7 +11,9 @@ Member
 -   Chaemin Im <2013-10138> coals1153@snu.ac.kr
 -   Yeji Ahn <2015-15838> yjahnn@snu.ac.kr
 
-Version 1.0
+Version 1.1
+
+1.1 >> Modify design spec image
 
 
 
@@ -139,7 +141,7 @@ Trigger: Click the 'Start STT' button.
 
 (The numbers in mockup is mapped to description numbers)
 
-<img width="1178" alt="User_Interface" src="https://user-images.githubusercontent.com/34740877/66252204-8c34f380-e793-11e9-84da-c60b4ad04b81.png">
+<img width="1178" alt="User_Interface" src="https://user-images.githubusercontent.com/34740877/71006068-18667e00-2128-11ea-9c74-a8cf9ffc7981.png">
 
 1.  If a user clicks New Meeting button, *Create Meeting Note modal* page pops up. In this page, the user inputs meeting note name, meeting location, and participants. Putting meeting note name is mandatory, otherwise *'Confirm'* button is disabled.
 2.  After clicking the confirm button in the Create Meeting Note modal, the user will be redirected to a Meeting Note page. This page consists of several block-creating buttons in the left side of the page. Users can use these blocks freely to write meeting notes efficiently. Also, any block can be deleted by pressing *'Delete'* button.
