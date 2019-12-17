@@ -79,8 +79,6 @@ The functionality and the requirement for each page are described as below.
     * User can modify basic note infomation directly
     * User can modify layout by drag and drop
     * If user clicks block icons located in, new blocks be created
-    * If user clicks the block, Note Right Page Unfocus change to Note Right Page Focus, after then user can modify contents
-    * If user clicks the block already clicked, Note Right Page Focus change to Note Right Page Unfocus
     * If user clicks auto typing button, ML auto typing activate and all speechs are recorded. If user clicks delete note button, note is deleted
 
 
@@ -122,13 +120,7 @@ Note
     * handleStartAutoTyping(): Start the auto-typing speech-to-text ML feature. 
     * handleCompleteMeeting(): Complete the auto-typing speech-to-text ML feature.
 
-2. Note Right Unfocus
-    * handleClickPreviousNote(): Shows the overview of the specific previous note. 
-
-3. Note Right Unfocus
-    * handleDeleteNote(): Delete the specific meeting note. 
-
-4. Basic Info Modal
+2. Basic Info Modal
     * handleChangeNoteTitle(note_title: string): Save input value of note title typed by user.
     * handleChangeMeetingDate(meeting_date: datetimefield): Save input value of meeting date typed by user.
     * handleChangeParticipant(participant: string[]): Save input value of participants typed by user.
