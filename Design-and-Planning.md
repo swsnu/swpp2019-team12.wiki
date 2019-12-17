@@ -33,7 +33,7 @@ Meetingoverflow is a powerful service that allows you to write and manage your m
 
 ### Schema
 
-<img width="576" alt="스크린샷 2019-12-18 오전 1 15 51" src="https://user-images.githubusercontent.com/35886730/71013500-202c1f80-2134-11ea-8ea6-1204d1007887.png">
+![Basic Database ER Diagram (Crow's Foot)](https://user-images.githubusercontent.com/35886730/71014215-eb6c9800-2134-11ea-85a1-36664c9f130c.png)
 
 
 
