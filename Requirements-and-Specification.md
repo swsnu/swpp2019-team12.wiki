@@ -59,10 +59,10 @@ There are two competitors in documention tool service: 'Google Docs' and 'Notion
 **Scenario**:
 
 1.  After logging in to a participating workspace, user can create a new meeting note.
-2.  In creating a meeting note page, user can add or delete or modify the components of template(ex. agenda block/graph/calender/image) freely.
+2.  In creating a meeting note page, user can add or delete or modify blocks that Meetingoverflow provides(ex. agenda block/text block/todo block/image block) freely.
 3.  User can create agenda blocks per each agenda, and inside the agenda block, user can write details of the meeting and Todos.
 4.  User can assign workspace participants to each Todos.
-5.  User can tag important keywords to each meeting and save the meeting note by clicking Completed button.
+5.  User can tag important keywords to each meeting.
 
 **Exception:**
 
