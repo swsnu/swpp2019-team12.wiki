@@ -83,13 +83,6 @@ The functionality and the requirement for each page are described as below.
     * If user clicks the block already clicked, Note Right Page Focus change to Note Right Page Unfocus
     * If user clicks auto typing button, ML auto typing activate and all speechs are recorded. If user clicks delete note button, note is deleted
 
-7.  NoteRightPageUnfocus(/:workspace_name/:w_id/:note_title/:n_id)
-    * Note Right Page in unfocus status
-    * User can see all previous meeting note
-    * If user clicks previous meeting note, Note Left Page of specific note appears below If user clicks delete block button, block is deleted
-
-8.  NoteRightPagefocus(/:workspace_name/:w_id/:note_title/:n_id) Note Right Page in focus status
-    * User can modify contents of specific block.
 
 ## Controller Design
 
@@ -189,18 +182,13 @@ Blocks
     - handleChangeTitle(content: string): Save input value of content typed by user. 
 2. Block Image
     - handleChangeImage(content: Image): Save image file of content uploaded by user. 
-3. Block Calendar
-    - handleChangeCalendar(content: Calendar): Save calendar object uploaded by user. 
-4. Block Table
-    - handleChangeTable(content: Table): Save table object of content that is uploaded by user. 
-5. Block Todo
+3. Block Todo
     - handleChangeTodo(content: string): Save input value of todo typed by user. 
     - handleChangeStatus(is_done: boolean): Save todo status designated by user. 
     - handleAssign(): Renders teammates name list so that one can assign todos to teammates.
-6. Block Preview Agenda
-    - handleClickToDetail(): Renders detailed preview page of agenda. 
-7. Block Preview PDF
-    - handleClickToDetail(): Renders detailed preview page of PDF file.
+4. Block Agenda
+    - handleClickToDetail(): Renders detailed page of agenda. 
+
 
 ## Backend Design
 
@@ -218,9 +206,8 @@ to test. In sprint 3, we would cover test RESTful API about authentication, plan
 - React: Enzyme & Jest 
 - Django: Python unit test
 
-### Acceptance & Integration Testing
-Cucumber automatically maps user stories into tests for user and provides testing without a human in the loop to perform the actions, so we will use Cucumber for acceptance testing. For integration testing, we will use Travis CI.
-- Acceptance Testing: Cucumber 
+### Integration Testing
+For integration testing, we will use Travis CI.
 - Integration Testing: Travis CI
 
 ## External APIs
