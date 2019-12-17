@@ -86,7 +86,7 @@ There are two competitors in documention tool service: 'Google Docs' and 'Notion
 
 **Feature**: Overview previous meeting notes.
 
-**Actors**: Those who want to check their TODOs and previous meeting notes
+**Actors**: Those who want to check the flow of their meeting.
 
 **Precondition**: User has to be logged in, and previous meeting notes should exist.
 
@@ -94,7 +94,7 @@ There are two competitors in documention tool service: 'Google Docs' and 'Notion
 
 **Scenario**:
 
-1.  Workspace home webpage displays the progress of agendas, Todos assigned to each user, and the flow of the previous meeting notes.
+1.  Workspace home webpage displays the progress of the meeting.
 2.  If user want to see the detailed content, user can choose the meeting note of a specific date.
 3.  When clicking Todo, user can see the meeting note containing corresponding Todo.
 4.  After completing Todo, user clicks 'Done' button.
@@ -113,9 +113,9 @@ There are two competitors in documention tool service: 'Google Docs' and 'Notion
 
 **Feature**: Providing STT(Speech to Text) Feature (ML)
 
-**Actors**: Those who want to check context of the meeting afterwards
+**Actors**: Those who want their meeting auto-typed.
 
-**Precondition**: User should be on the creating meeting note page. Users' voices should be registered in the ML and there is no identical voice.
+**Precondition**: User should be on the creating meeting note page.
 
 Trigger: Click the 'Start STT' button.
 
@@ -125,15 +125,15 @@ Trigger: Click the 'Start STT' button.
 
 1.  Users keep participate in the meeting.
 2.  User can terminate the recording by clicking Stop button or quitting writing the meeting note.
-3.  The service automatically save the speedwriting of the meeting sorted by each participant's voice.
-4.  User can check the speedwriting of the meeting by clicking 'voice recording' button.
+3.  The service automatically save the speedwriting of the meeting.
+4.  User can check the speedwriting of the meeting in the right side of the note writing page.
 
 **Acceptance Test**:
 
 1.  User clicks 'STT' button inside the meeting note.
 2.  Space which renders text pops up in the right side of the screen, and processed text is stacked in the space.
-3.  STT를 사용한 회의록을 선택하면, 화면 우측에 녹음 기록 보기 버튼이 생긴다. Meeting note which had used the STT feature, the note displays 'Speedwriting' button on the right side of the screen.
-4.  버튼을 선택하면 저장된 텍스트가 나타난다. When clicking the 'Speedwriting' button, the voice record processed text is displayed.
+3.  Meeting note which had used the STT feature, the note displays 'Speedwriting' button on the right side of the screen.
+4.  When clicking the 'Auto-type' button, the voice record processed text is displayed in the right side of the note writing page.
 
 
 
