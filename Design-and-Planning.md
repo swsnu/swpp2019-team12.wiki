@@ -36,8 +36,6 @@ Dashboard
 1. Left Bar
 * handleCreateWorkspace(): Create new workspace.
 * handleChangeWorkspace(): Change to another workspace. 
-* handleWorkspaceSetting(): Render the setting page of workspace. 
-* handleTemplateSetting(): Render the template setting page of workspace. 
 * handleInviteMembers(): Renders modal that user can search other teammates and invite them to the workspace.
 * handleCreateNote(): Render the basic info modal page for creating new meeting note. 
 
