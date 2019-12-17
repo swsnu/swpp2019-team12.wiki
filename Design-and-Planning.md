@@ -10,9 +10,9 @@ Members:
 - Chaemin Im <2013-10138> [coals1153@snu.ac.kr](mailto:coals1153@snu.ac.kr)
 - Yeji Ahn <2015-15838> [yjahnn@snu.ac.kr](mailto:yjahnn@snu.ac.kr)
 
-Version 2.0
+Version 2.1
 
-
+2.1 >> Modify design spec image
 
 
 ## Overall Description 
@@ -39,7 +39,7 @@ Meetingoverflow is a powerful service that allows you to write and manage your m
 ## View
 Here is the interface of view design 
 
-<img width="666" alt="스크린샷 2019-12-17 오후 9 16 01" src="https://user-images.githubusercontent.com/35886730/70994945-a20b5100-2112-11ea-95cd-7b4efb462721.png">
+<img width="666" alt="스크린샷 2019-12-17 오후 9 16 01" src="https://user-images.githubusercontent.com/34740877/71006068-18667e00-2128-11ea-9c74-a8cf9ffc7981.png">
 
 The functionality and the requirement for each page are described as below. 
 
